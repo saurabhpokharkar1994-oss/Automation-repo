@@ -1,0 +1,11 @@
+{
+		"name":"Nisarg",
+		"location": "DP Road",
+		"description": "A great place for food",
+		"contactNumber": "797654323",
+		"cuisineType": "INDIAN",
+		"isActive": true,
+		"hygieneStatus": "Certified",
+	    "rating": 4.7
+ 
+	}
